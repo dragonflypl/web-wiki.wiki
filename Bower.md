@@ -1,4 +1,3 @@
-## Bower
 #### Configuration
 * .bowerrc - it is Bower (as a tool) configuration file. Used to:
  * configure the name of the folder were Bower installs packages:
